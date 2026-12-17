@@ -10,8 +10,6 @@
 
 ---
 
-## Стек
-
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=cpp,python,html,css,git,github,cmake,linux,windows&theme=dark" alt="C++, Python, HTML, CSS, Git, GitHub, CMake, Linux, Windows">
